@@ -644,6 +644,24 @@ a {
   padding-right: 70px;
   margin-top: 18px;
 }
+
+/* label pill above the title */
+.detail-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--text);
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--blue-soft);
+  margin-top: 10px;
+}
+.detail-label[hidden] {
+  display: none;
+}
+.detail-label + .detail-title {
+  margin-top: 12px;
+}
 .detail-date {
   margin-top: 14px;
   font-size: 0.95rem;
@@ -686,6 +704,45 @@ a {
   font-weight: 800;
   text-decoration: none;
 }
+
+.detail-tools {
+  font-size: 0.95rem;
+  color: #2b2b2b;
+}
+.detail-tools .tools-mark {
+  /* soft-yellow highlighter, same as About me */
+  background: linear-gradient(transparent 55%, var(--yellow-soft) 55%);
+}
+
+/* ---------- Long case-study text in project details ---------- */
+.detail-body .d-h {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-top: 10px;
+}
+.detail-body .d-list {
+  padding-left: 22px;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.detail-body .d-list li {
+  padding-left: 2px;
+}
+.detail-body .d-list strong,
+.detail-body .d-desc strong {
+  color: var(--text);
+}
+.detail-body .d-note {
+  font-size: 0.9rem;
+  color: var(--muted);
+  background: var(--blue-soft);
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
 @media (max-width: 480px) {
   .project-detail {
     padding: 22px 18px 24px;

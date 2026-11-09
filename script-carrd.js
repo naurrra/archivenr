@@ -50,9 +50,29 @@
   const list = document.getElementById('folderList');
   const detail = document.getElementById('projectDetail');
   if (list && detail) {
+    const labelEl = document.getElementById('detailLabel');
     const titleEl = document.getElementById('detailTitle');
     const dateEl  = document.getElementById('detailDate');
     const roleEl  = document.getElementById('detailRole');
+    const toolsEl = document.getElementById('detailTools');
+
+    // plain text line (date / role), hidden when empty
+    function setLine(el, value) {
+      if (!el) return;
+      el.textContent = value || '';
+      el.hidden = !value;
+    }
+    // tools as plain text with a soft-yellow highlight (like the About me text), hidden when empty
+    function setTools(el, value) {
+      if (!el) return;
+      el.textContent = '';
+      el.hidden = !value;
+      if (!value) return;
+      const mark = document.createElement('span');
+      mark.className = 'tools-mark';
+      mark.textContent = value;
+      el.appendChild(mark);
+    }
     const bodyEl  = document.getElementById('detailBody');
     const projects = {};  // id -> project data, filled by the projects/*.js files
     const loaded = {};    // src -> Promise of project data
@@ -96,17 +116,29 @@
     function openProject(item) {
       current = item;
       titleEl.textContent = item.querySelector('.folder-name').textContent;
-      dateEl.textContent = '';
-      roleEl.textContent = '';
+      setLine(dateEl, '');
+      setLine(roleEl, '');
+      setTools(toolsEl, '');
+      labelEl.hidden = true;
       bodyEl.innerHTML = '<p class="d-desc">Loading…</p>';
       list.hidden = true;
       detail.hidden = false;
 
       loadDetails(item.dataset.src).then(data => {
         if (current !== item) return;   // another project was opened meanwhile
-        dateEl.textContent = data.date || '';
-        roleEl.textContent = data.role || '';
-        bodyEl.innerHTML = data.html || '';
+        setLine(dateEl, data.date);
+        setLine(roleEl, data.role);
+        setTools(toolsEl, data.tools);
+
+        // the label (e.g. "Case Study") is shown above the title, the rest below the line
+        const tpl = document.createElement('template');
+        tpl.innerHTML = data.html || '';
+        const label = tpl.content.querySelector('.d-label');
+        labelEl.textContent = label ? label.textContent : '';
+        labelEl.hidden = !label;
+        if (label) label.remove();
+        bodyEl.innerHTML = '';
+        bodyEl.appendChild(tpl.content);
       }).catch(err => {
         if (current !== item) return;
         console.error('[portfolio]', err.message);
