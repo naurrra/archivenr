@@ -3,7 +3,7 @@
 // Edit the text below. Keep the class names and the backticks ` around html.
 registerProject('n8n-learning-series', {
   date: '',
-  role: 'n8n Instructor & AI Automation Facilitator',
+  role: 'Trainer',
   tools: 'n8n, JavaScript, Google Serivce, LLM, AI Agent, RAG, Embeddings, Vector Database, Email Integration',
   html: `
     <span class="d-label">Technical Training</span>

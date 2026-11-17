@@ -33,7 +33,9 @@ registerProject('mobile-sushi-app', {
 
 <p class="d-desc">The proposed solution was a mobile application that allows customers to browse the restaurant's menu and prepare their dine-in orders before arriving. 
 Complete application UI/UX layout and wireframe can be explored through this Figma <a href="https://www.figma.com/design/Py88VSWwd3pS0wQJwAIe9F/SUSHI-RESTO-APPS_PROTOTYPE-HIGH-FIDELITY--Copy-?node-id=4416-27&t=v791ZxwX1D4wUfAD-0" target="_blank"> design</a>.</p>
-<img class="d-preview" src="projects/image/sushi-app-preview.png" alt="Screenshot of Design" /> 
+<a href="projects/image/sushi-app-preview.png" data-lightbox>
+  <img class="d-preview" src="projects/image/sushi-app-preview.png" alt="Screenshot of Design" />
+</a>
 
 <p class="d-desc">Three main sections make up the application:</p>
 
@@ -46,7 +48,9 @@ Complete application UI/UX layout and wireframe can be explored through this Fig
 
     <h4 class="d-h">Testing</h4>
     <p class="d-desc">Usability testing was not conducted during this project. The final deliverable focused on the design and interactive prototyping stages using Figma that can be accessed <a href="https://www.figma.com/proto/Py88VSWwd3pS0wQJwAIe9F/SUSHI-RESTO-APPS_PROTOTYPE-HIGH-FIDELITY--Copy-?node-id=0-1&t=v791ZxwX1D4wUfAD-1" target="_blank">here</a>.</p>
-   <img class="d-img" src="projects/image/sushi-app-prototype.png" alt="Screenshot of Prototype" /> 
+    <a href="projects/image/sushi-app-prototype.png" data-lightbox>
+      <img class="d-img" src="projects/image/sushi-app-prototype.png" alt="Screenshot of Prototype" />
+    </a>
 
     <h4 class="d-h">Outcome &amp; Learnings</h4>
     <p class="d-desc">The project resulted in a Figma prototype that included the application's wireframes and UI design.</p>

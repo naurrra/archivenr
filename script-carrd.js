@@ -76,6 +76,45 @@
     const bodyEl  = document.getElementById('detailBody');
     const projects = {};  // id -> project data, filled by the projects/*.js files
     const loaded = {};    // src -> Promise of project data
+    const lightbox = document.createElement('div');
+    lightbox.className = 'image-lightbox';
+    lightbox.hidden = true;
+    lightbox.setAttribute('role', 'dialog');
+    lightbox.setAttribute('aria-modal', 'true');
+    lightbox.setAttribute('aria-label', 'Image preview');
+    lightbox.innerHTML = '<button class="image-lightbox-close" type="button" aria-label="Close image preview">Close</button>' +
+                         '<img alt="" />';
+    document.body.appendChild(lightbox);
+    const lightboxImage = lightbox.querySelector('img');
+    const lightboxClose = lightbox.querySelector('.image-lightbox-close');
+    let activeImageLink = null;
+
+    function closeLightbox() {
+      lightbox.hidden = true;
+      lightboxImage.removeAttribute('src');
+      if (activeImageLink) activeImageLink.focus();
+      activeImageLink = null;
+    }
+
+    bodyEl.addEventListener('click', event => {
+      const target = event.target instanceof Element ? event.target : null;
+      const link = target && target.closest('a[data-lightbox]');
+      if (!link || !bodyEl.contains(link)) return;
+      event.preventDefault();
+      activeImageLink = link;
+      lightboxImage.src = link.href;
+      const sourceImage = link.querySelector('img');
+      lightboxImage.alt = sourceImage ? sourceImage.alt : '';
+      lightbox.hidden = false;
+      lightboxClose.focus();
+    });
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', event => {
+      if (event.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !lightbox.hidden) closeLightbox();
+    });
 
     // each projects/*.js file calls this
     window.registerProject = (id, data) => { projects[id] = data; };
