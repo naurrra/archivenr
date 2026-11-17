@@ -15,7 +15,7 @@ registerProject('b2b-customer-portal', {
     <p class="d-desc">A telecommunications company needed a portal to integrate and display dashboards from Tableau Server for their business clients (B2B users) with a specific requirement: the portal had to reflect each business client's own branding when accessing their dashboards, rather than a single unified branding from the telco company itself.</p>
     <p class="d-desc">I was responsible for the design process (mockups) and front-end implementation of the user portal, including the theming system for white-labeling. The Tableau dashboards themselves were built and maintained by the data analytics team; my focus was integrating and presenting those dashboards within the portal through custom embedding and styling. The admin panel and backend features such as CRM logic and authentication were handled by a Backend Engineer.</p>
 
-    <h4 class="d-h">Problem Statement</h4>
+    <h4 class="d-h">Problem</h4>
     <p class="d-desc">The portal served two types of users with different needs:</p>
     <ol class="d-list">
       <li><strong>B2B Users:</strong> Access their Tableau dashboards through a portal styled to match their own company's branding (not the telco's)</li>
