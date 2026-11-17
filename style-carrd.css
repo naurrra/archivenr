@@ -751,11 +751,19 @@ a {
 
 /* ---------- Images in project details ---------- */
 .detail-body .d-img {
-  width: 100%;
+  width: 25%;
   height: auto;
-  border-radius: 12px;
+  border-radius: 0px;
   border: 1px solid var(--line);
 }
+
+.detail-body .d-preview {
+  width: 80%;
+  height: auto;
+  border-radius: 0px;
+  border: 1px solid var(--line);
+}
+
 .detail-body .d-gallery {
   display: grid;
   gap: 12px;

@@ -7,7 +7,7 @@ registerProject('mobile-sushi-app', {
   tools: 'Figma',
   html: `
     <span class="d-label">Case Study</span>
-    <p class="d-note"><em>Disclaimer: The project is an independent academic project developed as part of a university course assignment. It's intended solely for educational and portfolio purposes;
+    <p class="d-note"><em><b>Disclaimer</b>: The project is an independent academic project developed as part of a university course assignment. It's intended solely for educational and portfolio purposes;
     this project is not affiliated with, sponsored by, or officially endorsed by the brand. All trademarks, logos, product images, and other brand-related assets remain the property of their respective owners.
     The application concept and UI/UX design were created by the project team for learning purposes only. No commercial use or financial benefit is intended.</em></p>
 
@@ -16,7 +16,7 @@ registerProject('mobile-sushi-app', {
     <p class="d-desc">The application was designed to allow customers to browse the restaurant's menu and select their meals before arriving at the restaurant. This project was developed solely for educational purposes, with no commercial intentions or financial benefits for the brand.</p>
 
     <h4 class="d-h">Problem</h4>
-    <p class="d-desc">During peak hours, customers often have to spend considerable time waiting in queues and deciding what to order at the restaurant. This can lead to longer waiting times and a less convenient dining experience.</p>
+    <p class="d-desc">During peak hours, customer traffic at some restaurant branches can increase, making the ordering process more time-consuming. Customers may also need additional time to explore the menu and decide what to order. This presents an opportunity to improve the ordering experience by helping customers make informed decisions more conveniently and efficiently.</p>
     <p class="d-desc">The goal of this project was to address these issues by providing a mobile ordering solution that allows customers to explore the menu and prepare their orders in advance, helping reduce queue times and make the ordering process more efficient.</p>
 
     <h4 class="d-h">Process</h4>
@@ -30,8 +30,13 @@ registerProject('mobile-sushi-app', {
     </ol>
 
     <h4 class="d-h">Solution</h4>
-    <p class="d-desc">The proposed solution was a mobile application that allows customers to browse the restaurant's menu and prepare their dine-in orders before arriving.</p>
-    <p class="d-desc">The application consists of three main sections:</p>
+
+<p class="d-desc">The proposed solution was a mobile application that allows customers to browse the restaurant's menu and prepare their dine-in orders before arriving. 
+Complete application UI/UX layout and wireframe can be explored through this Figma <a href="https://www.figma.com/design/Py88VSWwd3pS0wQJwAIe9F/SUSHI-RESTO-APPS_PROTOTYPE-HIGH-FIDELITY--Copy-?node-id=4416-27&t=v791ZxwX1D4wUfAD-0" target="_blank"> design</a>.</p>
+<img class="d-preview" src="projects/image/sushi-app-preview.png" alt="Screenshot of Design" /> 
+
+<p class="d-desc">Three main sections make up the application:</p>
+
     <ol class="d-list">
       <li><strong>Home:</strong> Provides an overview and serves as the main navigation point for users.</li>
       <li><strong>Menu:</strong> Allows customers to explore available food and beverage options before visiting the restaurant.</li>
@@ -40,7 +45,8 @@ registerProject('mobile-sushi-app', {
     <p class="d-desc">By allowing customers to make their selections in advance, the application aims to minimize time spent deciding what to order at the restaurant and improve the overall dine-in experience.</p>
 
     <h4 class="d-h">Testing</h4>
-    <p class="d-desc">Usability testing was not conducted during this project. The final deliverable focused on the design and interactive prototyping stages using Figma.</p>
+    <p class="d-desc">Usability testing was not conducted during this project. The final deliverable focused on the design and interactive prototyping stages using Figma that can be accessed <a href="https://www.figma.com/proto/Py88VSWwd3pS0wQJwAIe9F/SUSHI-RESTO-APPS_PROTOTYPE-HIGH-FIDELITY--Copy-?node-id=0-1&t=v791ZxwX1D4wUfAD-1" target="_blank">here</a>.</p>
+   <img class="d-img" src="projects/image/sushi-app-prototype.png" alt="Screenshot of Prototype" /> 
 
     <h4 class="d-h">Outcome &amp; Learnings</h4>
     <p class="d-desc">The project resulted in a Figma prototype that included the application's wireframes and UI design.</p>
