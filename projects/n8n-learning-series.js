@@ -25,56 +25,82 @@ registerProject('n8n-learning-series', {
       <li>Demonstrated Google Sheets and email integrations, then facilitated workflow development and output evaluation.</li>
     </ol>
 
-    <h4 class="d-h">Solution</h4>
-    <p class="d-desc">The bootcamp was organized into four practical modules:</p>
 
-    <p class="d-desc"><strong>Module 1 &mdash; Sales Data Analysis</strong></p>
-    <ul class="d-list">
-      <li>Processed sales transaction data with JavaScript and n8n Code Nodes.</li>
-      <li>Analyzed the top five customers by purchase value and purchase frequency.</li>
-      <li>Integrated an AI Agent to generate sales insights and marketing recommendations.</li>
-    </ul>
+<h4 class="d-h">Solution</h4>
+<p class="d-desc">
+  The learning materials were structured into four practical modules to guide participants through a progressive learning journey, starting with AI Agent fundamentals and multi-agent orchestration, followed by RAG implementation, and finally building a conversational AI Assistant for real-world business applications.
+</p>
 
-    <p class="d-desc"><strong>Module 2 &mdash; Marketing Strategy (Non-RAG)</strong></p>
-    <ul class="d-list">
-      <li>Built a Marketing Strategy Agent using the sales analysis results.</li>
-      <li>Generated LLM-based recommendations without external knowledge retrieval.</li>
-      <li>Introduced a Critic Agent to review strategies, surface assumptions, and identify overlooked insights.</li>
-    </ul>
+<p class="d-desc"><strong>Module 1: Single AI Agent</strong></p>
+<ul class="d-list">
+  <li>Introduced the fundamentals of AI Agents and their implementation using n8n.</li>
+  <li>Processed sales transaction data using JavaScript and n8n Code Nodes.</li>
+  <li>Analyzed the top five customers based on purchase value and purchase frequency.</li>
+  <li>Built a single AI Agent to generate sales insights and marketing recommendations based on the processed data.</li>
+</ul>
+<img class="d-preview" src="projects/image/Workflow1.png" alt="Workflow 1" />
 
-    <p class="d-desc"><strong>Module 3 &mdash; Marketing Strategy with RAG</strong></p>
-    <ul class="d-list">
-      <li>Built an alternative workflow using the same sales data.</li>
-      <li>Implemented document processing, chunking, embeddings, and vector database integration.</li>
-      <li>Retrieved relevant internal company information to provide context for the Marketing Strategy Agent.</li>
-      <li>Introduced human verification to compare RAG and non-RAG outputs.</li>
-    </ul>
+<p class="d-desc"><strong>Module 2: Multiple AI Agents </strong></p>
+<ul class="d-list">
+  <li>Introduced multi-agent orchestration by extending the previous single-agent implementation.</li>
+  <li>Built a Marketing Strategy Agent using the sales analysis results as its input.</li>
+  <li>Implemented a Critic Agent to review generated strategies, challenge assumptions, and identify overlooked insights.</li>
+  <li>Demonstrated how multiple specialized agents can collaborate to produce more structured and refined outputs.</li>
+</ul>
+<img class="d-preview" src="projects/image/Workflow2.png" alt="Workflow 2" />
 
-    <p class="d-desc"><strong>Module 4 &mdash; Naya AI Assistant</strong></p>
-    <ul class="d-list">
-      <li>Built a conversational AI Assistant for a Sales Manager using n8n and Google Sheets as a sales data source.</li>
-      <li>Implemented weekly top-five product analysis, sales comparisons, cross-selling recommendations, and sales target calculations.</li>
-      <li>Integrated email automation for requested reports and scheduled weekly sales reports every Monday morning.</li>
-    </ul>
+<p class="d-desc"><strong>Module 3: Retrieval-Augmented Generation (RAG)</strong></p>
+<ul class="d-list">
+  <li>Introduced RAG concepts and demonstrated how external knowledge can enhance AI-generated responses.</li>
+  <li>Implemented document processing, text chunking, embeddings, and vector database integration.</li>
+  <li>Connected relevant internal company information to the Marketing Strategy Agent to provide additional business context.</li>
+  <li>Compared RAG and non-RAG outputs through human verification to understand the impact of knowledge retrieval on AI-generated recommendations.</li>
+</ul>
+<img class="d-preview" src="projects/image/Workflow3.png" alt="Workflow 3" />
 
-    <h4 class="d-h">Testing</h4>
-    <p class="d-desc">Conducted final hands-on testing with participants to validate the completed workflows. Participants were asked to trigger the email functionality and verify that the generated reports were successfully delivered to their Gmail inboxes.</p>
-    <p class="d-desc">The testing also demonstrated the integration between n8n, AI Agents, Google Sheets, and email automation, including the execution of scheduled reporting workflows.</p>
+<p class="d-desc"><strong>Module 4: AI Assistant </strong></p>
+<ul class="d-list">
+  <li>Built a conversational AI Assistant designed to support a Sales Manager in accessing and analyzing sales information.</li>
+  <li>Integrated n8n with Google Sheets as the primary sales data source.</li>
+  <li>Implemented features such as weekly top-five product analysis, sales comparisons, cross-selling recommendations, and sales target calculations.</li>
+  <li>Integrated email automation to deliver requested reports and configured scheduled weekly sales reports every Monday morning.</li>
+</ul>
+<img class="d-preview" src="projects/image/Workflow4.png" alt="Workflow 4" />
 
-    <h4 class="d-h">Outcome &amp; Learnings</h4>
-    <p class="d-desc">The training was designed to introduce participants to:</p>
-    <ul class="d-list">
-      <li>Multi-step workflow automation and orchestration with n8n.</li>
-      <li>JavaScript programming and data transformation in Code Nodes.</li>
-      <li>LLM integration, AI Agent orchestration, and output evaluation with human verification.</li>
-      <li>RAG using embeddings, vector databases, and retrieval.</li>
-      <li>External data and service integrations, conversational AI Assistants, and scheduled business automation.</li>
-    </ul>
-    <p class="d-desc">These are training objectives and intended learning outcomes, not claims of verified participant achievement.</p>
+<h4 class="d-h">Testing</h4>
+<p class="d-desc">
+  Conducted hands-on testing with participants to validate the functionality of the completed workflows. One of the key testing scenarios involved integrating Gmail with the AI Assistant to demonstrate how sales reports could be delivered directly to users rather than only being displayed within the workflow.
+</p>
+<p class="d-desc">
+  Gmail integration was particularly important because it demonstrated a practical business use case: Sales Managers could request reports through the AI Assistant and receive the generated results directly in their email inbox. The same integration was also used to support automated weekly reporting, reducing the need for manual report distribution.
+</p>
+<p class="d-desc">
+  Participants tested the email functionality by triggering report requests and checking their Gmail inboxes to confirm successful delivery. This validated the end-to-end integration between n8n, AI Agents, Google Sheets, and Gmail, including the scheduled reporting workflow.
+</p>
+<!-- <img class="d-img" src="projects/images/success-1.png" alt="Proof of Workflow 1 Success Running" /> -->
 
-    <h4 class="d-h">Team</h4>
-    <p class="d-desc">For this class, I served as the n8n Instructor, preparing the curriculum and learning materials, delivering technical demonstrations, and designing practical workflow exercises.</p>
-    <p class="d-desc">I guided participants through hands-on implementation, explained the underlying technical concepts, and helped troubleshoot workflow logic.</p>
+<h4 class="d-h">Outcome &amp; Learnings</h4>
+<p class="d-desc">
+  This bootcamp provided a valuable opportunity for me to deepen my understanding of AI Agent development, from building a single-agent workflow to orchestrating multiple agents for more complex tasks. Through preparing and delivering the sessions, I also gained practical experience in connecting AI Agents with business data, implementing RAG, and developing conversational AI Assistants.
+</p>
+<p class="d-desc">
+  Beyond the technical concepts, the bootcamp emphasized learning through practice. Participants were guided to understand how each component works and apply the concepts directly by building their own automation workflows using n8n.
+</p>
+<p class="d-desc">
+  By the end of the sessions, participants had the opportunity to develop their own workflows and explore how AI-powered automation could be applied to real-world business scenarios.
+</p>
+
+<h4 class="d-h">Team</h4>
+<p class="d-desc">
+  I served as the primary instructor for the practical and technical sessions covered in this bootcamp. Before my sessions, an initial instructor introduced the participants to the foundational AI concepts and provided an overview of the topics.
+</p>
+<p class="d-desc">
+  I then continued the learning process by delivering the hands-on sessions focused on AI Agent development, RAG implementation, and AI Assistant workflows using n8n. My responsibilities included preparing the technical learning materials, demonstrating workflow implementations, designing practical exercises, and guiding participants throughout the development process.
+</p>
+<p class="d-desc">
+  As the sole instructor for these sessions, I also supported participants in troubleshooting workflow logic and understanding how individual components could be integrated into complete, functional automation solutions.
+</p>
+
 
     <!-- optional image (path is from index.html, e.g. images/projects/...): -->
     <!-- <img class="d-img" src="images/projects/n8n-learning-series-1.png" alt="Screenshot of the project" /> -->

@@ -8,7 +8,7 @@ registerProject('b2b-customer-portal', {
   html: `
     <span class="d-label">Client Project</span>
 
-    <p class="d-note"><em>Note: The company identity in this case study has been anonymized to maintain confidentiality per the NDA agreement with the client. The design structure, flow, and work process shown represent the actual project.</em></p>
+    <p class="d-note"><em><b>Disclaimer:</b> The company identity in this case study has been anonymized to maintain confidentiality per the NDA agreement with the client. The design structure, flow, and work process shown represent the actual project.</em></p>
 
 
     <h4 class="d-h">Overview</h4>
