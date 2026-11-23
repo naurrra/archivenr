@@ -26,7 +26,12 @@ registerProject('b2b-customer-portal', {
     <h4 class="d-h">Process</h4>
     <ol class="d-list">
       <li><strong>Mockup</strong><br />
-        Built manually screen by screen in Figma, covering two flows: the user portal (with auth) and the admin panel (for branding configuration). Mockups were designed following the design guide provided by the client at the start of the project.</li>
+        Built manually screen by screen in Figma that can be accessed <a href="https://www.figma.com/design/ZtHiSmT3jZCK2NrMpX8cP6/Viz-Portal?t=qq72XVc7LvyRCYlq-0" target="_blank">here</a>. 
+        It covering two flows: the user portal (with auth) and the admin panel (for branding configuration). Mockups were designed following the design guide provided by the client at the start of the project.
+        <a href="projects/image/viz-pv.png" data-lightbox>
+          <img class="d-preview" src="projects/image/viz-pv.png" alt="Screenshot of Design" />
+        </a>
+      </li>
       <li><strong>Client Review</strong><br />
         Mockups were reviewed verbally with the client before moving into development, the client viewed the designs directly and gave feedback based on their company's design guide.</li>
       <li><strong>Design Challenge: Tableau Dashboards Overflowing the Container</strong><br />
@@ -38,7 +43,10 @@ registerProject('b2b-customer-portal', {
     </ol>
 
     <h4 class="d-h">Solution</h4>
-    <p class="d-desc">The final result was a portal consisting of two main parts, User Portal and Admin Panel. My contribution focused on the User Portal to building the wrapper that displays the business client's Tableau Server dashboard, with branding (logo, color) that adapts automatically based on the active theme of the logged-in client. Beside my main task, I also assisted the backend developer by creating CSS placeholders and determining component sizing, including the base styling for each client's color scheme and logo.</p>
+    <p class="d-desc">The final result was a portal consisting of two main parts, User Portal and Admin Panel. 
+    My contribution focused on the User Portal to building the wrapper that displays the business client's Tableau Server dashboard, with branding (logo, color) that adapts automatically based on the active theme of the logged-in client. </p>
+    
+    <p class="d-desc">Beside my main task, I also assisted the backend developer by creating CSS placeholders and determining component sizing, including the base styling for each client's color scheme and logo. The final version of the application can be viewed at this <a href="https://naurrra.github.io/viz-portal/" target="_blank">site</a>.</p>
 
     <h4 class="d-h">Testing &amp; Revisions</h4>
     <p class="d-desc">After the portal went live, testing was conducted with the client directly on the live web app (not on the mockup). This testing surfaced a significant revision: the client wanted their customer brand to have a fully custom color, rather than being limited to the palette prepared beforehand.</p>
@@ -51,8 +59,11 @@ registerProject('b2b-customer-portal', {
       <li>If I were to redo this project, I'd consider building the color system on CSS custom properties from the start (instead of fixed classes/themes), so custom client colors could be accommodated without adding a new theme for every new client</li>
     </ul>
 
-    <p class="d-note"><strong>Other team contributions:</strong> CRM logic, authentication, and backend systems were handled by a Backend Engineer.</p>
-
+    <!-- <p class="d-note"><strong>Other team contributions:</strong> CRM logic, authentication, and backend systems were handled by a Backend Engineer.</p> -->
+<h4 class="d-h">Team</h4>
+<p class="d-desc">
+  I was responsible for the UI/UX design and frontend development, covering the design of application interfaces, user experience flows, and frontend implementation. The Backend Engineer handled the CRM logic, authentication, and backend system development, ensuring the integration of frontend components with the application's core functionality.
+</p>
     <!-- optional image (path is from index.html, e.g. images/projects/...): -->
     <!-- <img class="d-img" src="images/projects/b2b-customer-portal-1.png" alt="Screenshot of the project" /> -->
 
